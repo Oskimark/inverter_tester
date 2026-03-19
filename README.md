@@ -2,7 +2,8 @@
 
 Generador de señales PWM de alta precisión basado en **Arduino** y la librería **TimerOne**, diseñado para el diagnóstico de controladores de motores, drivers de LED y circuitos de potencia.
 <img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/4ed31bcf-8b14-4482-8c35-e6be00f56f2c" />
-<img width="1600" height="627" alt="image" src="https://github.com/user-attachments/assets/7484064d-183f-46b0-b20d-87d2b0153eb0" />
+<img width="1155" height="564" alt="image" src="https://github.com/user-attachments/assets/9d675398-6eab-4052-b713-d7888e9cdd18" />
+
 
 ## 🚀 Características Principales
 
